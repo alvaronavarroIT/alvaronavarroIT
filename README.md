@@ -238,3 +238,7 @@ I am not interested in AI as a buzzword. I am interested in AI as leverage: fewe
 AI is not magic. It is mathematics, data, compute and human imagination moving at exponential speed.
 
 The people who understand it early will not just use the future. They will help design it.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/alvaronavarroIT/alvaronavarroIT/main/ai-evolution.png" width="100%" alt="AI Evolution Timeline" />
+</div>
