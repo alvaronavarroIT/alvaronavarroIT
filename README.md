@@ -34,11 +34,13 @@ languages:
 status: Open to long-term international opportunities
 ```
 
-I help people and organisations work reliably with technology.
+I am building my career at the speed technology is changing.
 
-I have been the IT contact and systems administrator for **more than 200 users at Parfums Christian Dior Switzerland**, and I currently work on a migration project at **Cornèr Bank in Lugano** through Experis.
+My professional path has taken me through IT support, systems administration and modern workplace environments in Switzerland, including supporting **more than 200 users at Parfums Christian Dior Switzerland** and working on a migration project at **Cornèr Bank in Lugano** through Experis.
 
-My strength is the point where systems meet people: diagnosing under pressure, explaining clearly, improving the workplace experience and turning complexity into something usable.
+But I do not see technology as a static job. I see it as a direction: every system I learn, every problem I solve and every tool I master moves me closer to the professional I am becoming.
+
+My focus now is growth: developing personally and professionally, understanding where technology is going, and preparing for a future where IT, automation and AI work together.
 
 <div align="center">
 
