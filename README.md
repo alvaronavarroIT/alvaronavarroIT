@@ -36,9 +36,9 @@ status: Open to long-term international opportunities
 
 I am building my career at the speed technology is changing.
 
-My professional path has taken me through IT support, systems administration and modern workplace environments in Switzerland, including supporting **more than 200 users at Parfums Christian Dior Switzerland** and working on a migration project at **Cornèr Bank in Lugano** through Experis.
+I am an AI researcher in formation, fascinated by technology, intelligence and the speed at which the future is arriving.
 
-But I do not see technology as a static job. I see it as a direction: every system I learn, every problem I solve and every tool I master moves me closer to the professional I am becoming.
+I live to discover, investigate and develop: to understand how intelligent systems work, how they change people, and how they will reshape work, learning and society.
 
 My focus now is growth: developing personally and professionally, understanding where technology is going, and preparing for a future where IT, automation and AI work together.
 
