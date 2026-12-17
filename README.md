@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:312e81,50:0891b2,75:22d3ee,100:a78bfa&height=300&section=header&text=ALVARO%20NAVARRO&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=IT%20SYSTEMS%20%E2%97%88%20MICROSOFT%20365%20%E2%97%88%20AI%20RESEARCH&descAlignY=54&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:312e81,50:0891b2,75:22d3ee,100:a78bfa&height=340&section=header&text=ALVARO%20NAVARRO&fontSize=76&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=IT%20SYSTEMS%20%E2%97%88%20MICROSOFT%20365%20%E2%97%88%20AI%20RESEARCH&descAlignY=54&descSize=20" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&pause=800&color=22D3EE&center=true&vCenter=true&width=900&lines=SYSTEMS+ONLINE.+PEOPLE+FIRST.;MICROSOFT+365+%2F+ENTRA+ID+%2F+INTUNE.;BUILDING+THE+AI-ASSISTED+WORKPLACE.;HUMAN+JUDGEMENT.+MACHINE+SPEED.;SWITZERLAND+%E2%80%A2+ENGLISH+%E2%80%A2+GLOBAL.)](https://git.io/typing-svg)
 
@@ -17,7 +17,7 @@
 
 </div>
 
-## ◈ IDENTITY CORE
+## ◈◈◈ IDENTITY CORE // ONLINE
 
 ```yaml
 operator: Alvaro Navarro Martinez
@@ -50,7 +50,7 @@ My focus now is growth: developing personally and professionally, understanding 
 
 ---
 
-## ◈ CORE SYSTEMS ONLINE
+## ◈◈◈ CORE SYSTEMS // ONLINE
 
 <div align="center">
 
@@ -79,7 +79,7 @@ My focus now is growth: developing personally and professionally, understanding 
 
 ---
 
-## ◈ AI RESEARCH PROTOCOL
+## ◈◈◈ AI RESEARCH PROTOCOL // ACTIVE
 
 <div align="center">
 
@@ -126,7 +126,7 @@ I am **building in public**: learning by creating, testing ideas in the real wor
 
 ---
 
-## ◈ LANGUAGE INTERFACE
+## ◈◈◈ LANGUAGE INTERFACE // SYNCED
 
 <div align="center">
 
@@ -139,7 +139,7 @@ I am **building in public**: learning by creating, testing ideas in the real wor
 
 ---
 
-## ◈ SIGNAL
+## ◈◈◈ SIGNAL // TRANSMITTING
 
 <div align="center">
 
