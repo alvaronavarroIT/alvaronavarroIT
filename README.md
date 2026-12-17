@@ -43,7 +43,7 @@ I live to discover, investigate and develop: to understand how intelligent syste
 My focus now is growth: developing personally and professionally, understanding where technology is going, and preparing for a future where IT, automation and AI work together.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/alvaronavarroIT/alvaronavarroIT/main/ai-evolution.png" width="100%" alt="AI Evolution Timeline" />
+<img src="https://raw.githubusercontent.com/alvaronavarroIT/alvaronavarroIT/main/ai-evolution.png?v=3" width="100%" alt="AI Evolution Timeline" />
 </div>
 
 
