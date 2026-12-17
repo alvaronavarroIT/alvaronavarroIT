@@ -156,3 +156,29 @@ Open to long-term IT opportunities with professional development, especially in 
 [LinkedIn](https://www.linkedin.com/in/alvaro--navarro) · [alvaronavarro.it@gmail.com](mailto:alvaronavarro.it@gmail.com) · [github.com/alvaronavarroIT](https://github.com/alvaronavarroIT)
 
 </div>
+
+---
+
+## ◈◈◈ AI EVOLUTION // MY INVOLVEMENT
+
+Technology did not change slowly. It accelerated.
+
+```text
+2017  Transformers changed how machines understand language
+2020  Large models learned from the world at scale
+2022  AI became conversational for everyone
+2023  Copilots entered everyday work
+2024  Agents started researching, planning and acting
+2025  Human-AI collaboration became a professional skill
+2026  The question is no longer if AI changes work, but who adapts first
+```
+
+I became involved because I refused to watch that change from the outside.
+
+While working in IT support and systems administration, I started asking a different question: **what happens when the workplace itself becomes intelligent?**
+
+That question turned into a parallel path: studying AI agents, testing workflows, designing prompts, evaluating outputs and building systems where human judgement stays in control while machines handle speed, research and repetition.
+
+I am not interested in AI as a buzzword. I am interested in AI as leverage: fewer repetitive tasks, faster decisions, better support, clearer information and more time for work that actually needs a human.
+
+> The future will not belong to people who fear AI, or to people who blindly trust it. It will belong to people who learn how to work with it.
