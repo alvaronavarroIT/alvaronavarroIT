@@ -182,3 +182,59 @@ That question turned into a parallel path: studying AI agents, testing workflows
 I am not interested in AI as a buzzword. I am interested in AI as leverage: fewer repetitive tasks, faster decisions, better support, clearer information and more time for work that actually needs a human.
 
 > The future will not belong to people who fear AI, or to people who blindly trust it. It will belong to people who learn how to work with it.
+
+---
+
+## ◈◈◈ AI TIMELINE // EDUCATIONAL PROJECT
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:020617,40:7c3aed,70:0891b2,100:22d3ee&height=130&section=header&text=THE%20EVOLUTION%20OF%20ARTIFICIAL%20INTELLIGENCE&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=55" width="100%" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=900&lines=FROM+IDEA+TO+INTELLIGENCE.;FROM+RULES+TO+LEARNING.;FROM+CHATBOTS+TO+AGENTS.;THE+FUTURE+IS+BEING+BUILT+NOW.)](https://git.io/typing-svg)
+
+</div>
+
+| Year | Milestone | Why it matters |
+|---|---|---|
+| **1950** | Turing Test | Asked whether machines could imitate human intelligence |
+| **1956** | Dartmouth Workshop | Artificial Intelligence got its name |
+| **1997** | Deep Blue beats Kasparov | Machines surpassed humans in chess |
+| **2011** | Watson wins Jeopardy! | AI handled language, clues and uncertainty |
+| **2012** | Deep Learning breakthrough | Neural networks transformed computer vision |
+| **2016** | AlphaGo beats Lee Sedol | AI mastered intuition-like strategy in Go |
+| **2017** | Transformers | The architecture behind modern language models |
+| **2020** | GPT-3 | Large models showed general language ability |
+| **2022** | ChatGPT | Conversational AI reached the public |
+| **2023** | Copilots everywhere | AI entered documents, code, search and work |
+| **2024** | Multimodal AI | Text, image, audio and video in one system |
+| **2025** | AI Agents | Systems began researching, planning and acting |
+| **2026** | Human-AI Teams | The skill is collaboration, judgement and adaptation |
+
+```text
+1950 ── idea
+1956 ── name
+1997 ── chess
+2012 ── deep learning
+2016 ── Go
+2017 ── transformers
+2022 ── conversation
+2024 ── multimodal
+2025 ── agents
+2026 ── human-AI teams ──► future
+```
+
+### What AI changed
+
+- **Work:** repetitive tasks became automatable, judgement became more valuable
+- **Education:** learning became personal, instant and interactive
+- **Creativity:** images, music, video and code became co-created
+- **Medicine:** diagnosis, research and discovery accelerated
+- **Business:** decisions became faster, data became usable
+- **IT:** support, administration and security began transforming
+
+### The lesson
+
+AI is not magic. It is mathematics, data, compute and human imagination moving at exponential speed.
+
+The people who understand it early will not just use the future. They will help design it.
