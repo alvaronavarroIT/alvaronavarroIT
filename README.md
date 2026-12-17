@@ -43,6 +43,11 @@ But I do not see technology as a static job. I see it as a direction: every syst
 My focus now is growth: developing personally and professionally, understanding where technology is going, and preparing for a future where IT, automation and AI work together.
 
 <div align="center">
+<img src="https://raw.githubusercontent.com/alvaronavarroIT/alvaronavarroIT/main/ai-evolution.png" width="100%" alt="AI Evolution Timeline" />
+</div>
+
+
+<div align="center">
 
 ### ⚡ Reliable systems · Clear support · Intelligent future ⚡
 
@@ -160,9 +165,6 @@ Open to long-term IT opportunities with professional development, especially in 
 ---
 
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/alvaronavarroIT/alvaronavarroIT/main/ai-evolution.png" width="100%" alt="AI Evolution Timeline" />
-</div>
 
 ## ◈◈◈ AI EVOLUTION // MY INVOLVEMENT
 
