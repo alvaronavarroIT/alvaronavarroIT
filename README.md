@@ -23,7 +23,7 @@
 operator: Alvaro Navarro Martinez
 base: Opfikon, Zurich area, Switzerland
 primary_system: IT Support & Systems Administration
-speciality: Microsoft 365 / Entra ID / Intune / Modern Workplace
+speciality: Artificial Intelligence / Research / Future Technology
 mission: Make technology reliable, human and intelligent
 parallel_protocol: AI researcher and builder
 languages:
@@ -52,35 +52,6 @@ My focus now is growth: developing personally and professionally, understanding 
 ### ⚡ Reliable systems · Clear support · Intelligent future ⚡
 
 </div>
-
----
-
-## ◈◈◈ CORE SYSTEMS // ONLINE
-
-<div align="center">
-
-![Microsoft 365](https://img.shields.io/badge/MICROSOFT%20365-0078D4?style=for-the-badge&logo=microsoft365&logoColor=white)
-![Entra ID](https://img.shields.io/badge/ENTRA%20ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Intune](https://img.shields.io/badge/INTUNE-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Windows](https://img.shields.io/badge/WINDOWS-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-![Active Directory](https://img.shields.io/badge/ACTIVE%20DIRECTORY-1e40af?style=for-the-badge&logo=microsoft&logoColor=white)
-![PowerShell](https://img.shields.io/badge/POWERSHELL-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![ServiceNow](https://img.shields.io/badge/SERVICENOW-62D84E?style=for-the-badge&logo=servicenow&logoColor=black)
-![Networks](https://img.shields.io/badge/NETWORKS%20%26%20VPN-020617?style=for-the-badge&logo=cisco&logoColor=white)
-
-</div>
-
-```text
-┌──────────────────────┬────────────────────────────────────────────────┐
-│ MODERN WORKPLACE     │ Microsoft 365 · Entra ID · Intune · Windows   │
-│ SYSTEMS ADMIN        │ Active Directory · Server · Imaging · Access  │
-│ IT SUPPORT           │ 1st & 2nd level · Deskside · Hardware · AV    │
-│ CONNECTIVITY         │ LAN · VPN · Troubleshooting                   │
-│ AUTOMATION           │ PowerShell · Process improvement              │
-│ SERVICE MANAGEMENT   │ ServiceNow · Structured incident handling     │
-└──────────────────────┴────────────────────────────────────────────────┘
-```
 
 ---
 
