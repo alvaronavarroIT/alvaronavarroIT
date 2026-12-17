@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,35:1e1b4b,65:0891b2,100:22d3ee&height=280&section=header&text=ALVARO%20NAVARRO&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=IT%20SYSTEMS%20%7C%20MICROSOFT%20365%20%7C%20AI%20RESEARCH&descAlignY=56&descSize=19" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:1e1b4b,65:0891b2,100:22d3ee&height=240&section=header&text=ALVARO%20NAVARRO&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=IT%20SYSTEMS%20%7C%20MICROSOFT%20365%20%7C%20AI%20RESEARCH&descAlignY=56&descSize=19" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=900&color=22D3EE&center=true&vCenter=true&width=820&lines=SYSTEMS+ONLINE.+PEOPLE+FIRST.;MICROSOFT+365+%2F+ENTRA+ID+%2F+INTUNE.;BUILDING+THE+AI-ASSISTED+WORKPLACE.;SWITZERLAND+%E2%80%A2+ENGLISH+%E2%80%A2+GLOBAL+MINDSET.)](https://git.io/typing-svg)
 
@@ -116,7 +116,7 @@ Open to long-term IT opportunities with professional development, especially in 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:22d3ee,40:0891b2,70:1e1b4b,100:020617&height=150&section=footer&text=LET%27S%20BUILD%20WHAT%27S%20NEXT&fontSize=28&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,40:0891b2,70:1e1b4b,100:020617&height=140&section=footer&text=LET%27S%20BUILD%20WHAT%27S%20NEXT&fontSize=28&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 [LinkedIn](https://www.linkedin.com/in/alvaro--navarro) · [alvaronavarro.it@gmail.com](mailto:alvaronavarro.it@gmail.com)
 
