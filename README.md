@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:1e1b4b,65:0891b2,100:22d3ee&height=240&section=header&text=ALVARO%20NAVARRO&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=IT%20SYSTEMS%20%7C%20MICROSOFT%20365%20%7C%20AI%20RESEARCH&descAlignY=56&descSize=19" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:312e81,50:0891b2,75:22d3ee,100:a78bfa&height=300&section=header&text=ALVARO%20NAVARRO&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=IT%20SYSTEMS%20%E2%97%88%20MICROSOFT%20365%20%E2%97%88%20AI%20RESEARCH&descAlignY=54&descSize=20" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=900&color=22D3EE&center=true&vCenter=true&width=820&lines=SYSTEMS+ONLINE.+PEOPLE+FIRST.;MICROSOFT+365+%2F+ENTRA+ID+%2F+INTUNE.;BUILDING+THE+AI-ASSISTED+WORKPLACE.;SWITZERLAND+%E2%80%A2+ENGLISH+%E2%80%A2+GLOBAL+MINDSET.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&pause=800&color=22D3EE&center=true&vCenter=true&width=900&lines=SYSTEMS+ONLINE.+PEOPLE+FIRST.;MICROSOFT+365+%2F+ENTRA+ID+%2F+INTUNE.;BUILDING+THE+AI-ASSISTED+WORKPLACE.;HUMAN+JUDGEMENT.+MACHINE+SPEED.;SWITZERLAND+%E2%80%A2+ENGLISH+%E2%80%A2+GLOBAL.)](https://git.io/typing-svg)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&lines=%3E+booting+modern+workplace...;%3E+loading+human-AI+collaboration...;%3E+status%3A+ready+to+build." alt="terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=A78BFA&center=true&vCenter=true&width=820&lines=%3E+booting+modern+workplace...;%3E+loading+human-AI+collaboration...;%3E+syncing+people%2C+systems+and+intelligence...;%3E+status%3A+READY+TO+BUILD" alt="terminal boot" />
 
 <br/>
 
@@ -13,20 +13,24 @@
 [![GitHub](https://img.shields.io/badge/GITHUB-alvaronavarroIT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alvaronavarroIT)
 [![Switzerland](https://img.shields.io/badge/BASE-SWITZERLAND-DA291C?style=for-the-badge&logo=switzerland&logoColor=white)](#)
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0891b2,100:a78bfa&height=6&section=header" width="100%" />
+
 </div>
 
----
-
-## ◈ WHO I AM
+## ◈ IDENTITY CORE
 
 ```yaml
-name: Alvaro Navarro Martinez
+operator: Alvaro Navarro Martinez
 base: Opfikon, Zurich area, Switzerland
-role: IT Support & Systems Administration
+primary_system: IT Support & Systems Administration
 speciality: Microsoft 365 / Entra ID / Intune / Modern Workplace
 mission: Make technology reliable, human and intelligent
-parallel_path: AI researcher and builder
-languages: [Spanish native, English C1/C2, German B2, Italian B2]
+parallel_protocol: AI researcher and builder
+languages:
+  Spanish: native
+  English: C1/C2
+  German: B2, improving
+  Italian: B2
 status: Open to long-term international opportunities
 ```
 
@@ -36,11 +40,15 @@ I have been the IT contact and systems administrator for **more than 200 users a
 
 My strength is the point where systems meet people: diagnosing under pressure, explaining clearly, improving the workplace experience and turning complexity into something usable.
 
-> **Reliable systems. Clear support. Intelligent future.**
+<div align="center">
+
+### ⚡ Reliable systems · Clear support · Intelligent future ⚡
+
+</div>
 
 ---
 
-## ◈ CORE SYSTEMS
+## ◈ CORE SYSTEMS ONLINE
 
 <div align="center">
 
@@ -48,40 +56,51 @@ My strength is the point where systems meet people: diagnosing under pressure, e
 ![Entra ID](https://img.shields.io/badge/ENTRA%20ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Intune](https://img.shields.io/badge/INTUNE-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Windows](https://img.shields.io/badge/WINDOWS-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
 ![Active Directory](https://img.shields.io/badge/ACTIVE%20DIRECTORY-1e40af?style=for-the-badge&logo=microsoft&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/POWERSHELL-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![ServiceNow](https://img.shields.io/badge/SERVICENOW-62D84E?style=for-the-badge&logo=servicenow&logoColor=black)
-![VPN](https://img.shields.io/badge/NETWORKS%20%26%20VPN-020617?style=for-the-badge&logo=cisco&logoColor=white)
+![Networks](https://img.shields.io/badge/NETWORKS%20%26%20VPN-020617?style=for-the-badge&logo=cisco&logoColor=white)
 
 </div>
 
-| Module | Capability |
-|---|---|
-| **Modern Workplace** | Microsoft 365, Entra ID, Intune, Windows, endpoint management |
-| **Systems Administration** | Active Directory, Windows Server, imaging, deployment, access |
-| **IT Support** | 1st & 2nd level, deskside, hardware, meeting rooms, AV |
-| **Connectivity** | LAN, VPN, troubleshooting |
-| **Automation** | PowerShell, practical process improvement |
-| **Service Management** | ServiceNow, structured incident handling |
+```text
+┌──────────────────────┬────────────────────────────────────────────────┐
+│ MODERN WORKPLACE     │ Microsoft 365 · Entra ID · Intune · Windows   │
+│ SYSTEMS ADMIN        │ Active Directory · Server · Imaging · Access  │
+│ IT SUPPORT           │ 1st & 2nd level · Deskside · Hardware · AV    │
+│ CONNECTIVITY         │ LAN · VPN · Troubleshooting                   │
+│ AUTOMATION           │ PowerShell · Process improvement              │
+│ SERVICE MANAGEMENT   │ ServiceNow · Structured incident handling     │
+└──────────────────────┴────────────────────────────────────────────────┘
+```
 
 ---
 
 ## ◈ AI RESEARCH PROTOCOL
 
-Alongside my IT career, I am developing a parallel path as an **AI researcher and builder**.
+<div align="center">
 
-I study and build around one question:
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:312e81,50:7c3aed,100:06b6d4&height=120&section=header&text=AI%20RESEARCH%20PROTOCOL&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" />
+
+</div>
+
+Alongside my IT career, I am developing a parallel path as an **AI researcher and builder**.
 
 ### How can AI agents take real work off people's plates without taking away human judgement?
 
 ```text
-┌─ AI FOCUS ───────────────────────────────────────────────┐
-│  Agents for productivity and professional workflows     │
-│  Human-AI collaboration                                 │
-│  Prompt design and evaluation                           │
-│  Automation of repetitive knowledge work                │
-│  The future of IT support and systems administration    │
-└─────────────────────────────────────────────────────────┘
+        HUMAN JUDGEMENT
+              │
+              ▼
+┌──────────────────────────────┐
+│        AI AGENT LAYER        │
+│  Research · Organise · Draft │
+│  Follow up · Prepare · Learn │
+└──────────────────────────────┘
+              │
+              ▼
+        REAL WORK, DONE BETTER
 ```
 
 <div align="center">
@@ -93,31 +112,45 @@ I study and build around one question:
 
 </div>
 
+**Current research vectors**
+
+- 🤖 AI agents for productivity and professional workflows
+- 🧠 Human-AI collaboration
+- ✍️ Prompt design and evaluation
+- ⚙️ Automation of repetitive knowledge work
+- 🔮 The future of IT support and systems administration
+
 I am **building in public**: learning by creating, testing ideas in the real world and documenting what works, what fails and what comes next.
 
 ---
 
 ## ◈ LANGUAGE INTERFACE
 
-| Language | Level |
-|---|---|
-| 🇪🇸 Spanish | Native |
-| 🇬🇧 English | C1/C2 |
-| 🇩🇪 German | B2, improving |
-| 🇮🇹 Italian | B2 |
+<div align="center">
+
+![Spanish](https://img.shields.io/badge/ESPAÑOL-NATIVE-AA151B?style=for-the-badge)
+![English](https://img.shields.io/badge/ENGLISH-C1%2FC2-012169?style=for-the-badge)
+![German](https://img.shields.io/badge/DEUTSCH-B2-000000?style=for-the-badge)
+![Italian](https://img.shields.io/badge/ITALIANO-B2-009246?style=for-the-badge)
+
+</div>
 
 ---
 
 ## ◈ SIGNAL
 
-**Based in Switzerland. Working in English. Thinking globally.**
+<div align="center">
 
-Open to long-term IT opportunities with professional development, especially in international environments where technology, people and AI meet.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=820&lines=BASED+IN+SWITZERLAND.;WORKING+IN+ENGLISH.;THINKING+IN+SYSTEMS.;BUILDING+WHAT%27S+NEXT.)](https://git.io/typing-svg)
+
+</div>
+
+Open to long-term IT opportunities with professional development, especially in international environments where **technology, people and AI** meet.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,40:0891b2,70:1e1b4b,100:020617&height=140&section=footer&text=LET%27S%20BUILD%20WHAT%27S%20NEXT&fontSize=28&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a78bfa,30:22d3ee,60:0891b2,100:020617&height=180&section=footer&text=LET%27S%20BUILD%20WHAT%27S%20NEXT&fontSize=34&fontColor=ffffff&animation=twinkling&fontAlignY=65" width="100%" />
 
-[LinkedIn](https://www.linkedin.com/in/alvaro--navarro) · [alvaronavarro.it@gmail.com](mailto:alvaronavarro.it@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/alvaro--navarro) · [alvaronavarro.it@gmail.com](mailto:alvaronavarro.it@gmail.com) · [github.com/alvaronavarroIT](https://github.com/alvaronavarroIT)
 
 </div>
