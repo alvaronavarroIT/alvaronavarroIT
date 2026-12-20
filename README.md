@@ -1,218 +1,238 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:312e81,50:0891b2,75:22d3ee,100:a78bfa&height=340&section=header&text=ALVARO%20NAVARRO&fontSize=76&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=IT%20SYSTEMS%20%E2%97%88%20MICROSOFT%20365%20%E2%97%88%20AI%20RESEARCH&descAlignY=54&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:312e81,50:0891b2,75:22d3ee,100:a78bfa&height=340&section=header&text=ALVARO%20NAVARRO&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=IT%20SYSTEMS%20%E2%97%88%20MICROSOFT%20365%20%E2%97%88%20AI%20RESEARCH&descAlignY=54&descSize=20" width="100%" alt="Álvaro Navarro — IT Systems, Microsoft 365, AI Research" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&pause=800&color=22D3EE&center=true&vCenter=true&width=900&lines=SYSTEMS+ONLINE.+PEOPLE+FIRST.;MICROSOFT+365+%2F+ENTRA+ID+%2F+INTUNE.;BUILDING+THE+AI-ASSISTED+WORKPLACE.;HUMAN+JUDGEMENT.+MACHINE+SPEED.;SWITZERLAND+%E2%80%A2+ENGLISH+%E2%80%A2+GLOBAL.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&pause=800&color=22D3EE&center=true&vCenter=true&width=900&lines=SYSTEMS+ONLINE.+PEOPLE+FIRST.;MICROSOFT+365+%2F+ENTRA+ID+%2F+INTUNE.;BUILDING+THE+AI-ASSISTED+WORKPLACE.;HUMAN+JUDGEMENT.+MACHINE+SPEED.)](https://git.io/typing-svg)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=A78BFA&center=true&vCenter=true&width=820&lines=%3E+booting+modern+workplace...;%3E+loading+human-AI+collaboration...;%3E+syncing+people%2C+systems+and+intelligence...;%3E+status%3A+READY+TO+BUILD" alt="terminal boot" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=%24+whoami+%E2%86%92+IT+Support+%26+Systems+%7C+AI+researcher+in+formation;%24+mission+%E2%86%92+secure%2C+reliable%2C+human-centred+IT;%24+status+%E2%86%92+learning+in+public+%C2%B7+Switzerland" alt="Terminal animada con mi misión" />
+
+[![Ubicación](https://img.shields.io/badge/Base-Suiza-0891b2?style=for-the-badge&logo=googlemaps&logoColor=white)](#contacto)
+[![Trabajo en inglés](https://img.shields.io/badge/Trabajo-en%20ingl%C3%A9s-312e81?style=for-the-badge&logo=googletranslate&logoColor=white)](#idiomas)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alvaro-navarro)
+[![Correo](https://img.shields.io/badge/Correo-Escribirme-22d3ee?style=for-the-badge&logo=gmail&logoColor=black)](mailto:alvaronavarro.it@gmail.com)
+
+**🛰️ Misión · 🧠 Academia de IA · 🔭 Radar · 🧰 Herramientas · 🌍 Idiomas · 📡 Contacto**
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312e81,50:22d3ee,100:a78bfa&height=6" width="100%" alt="" />
+
+## 🛰️ Misión
+
+> **Sistemas seguros y fiables, con las personas en el centro.** Trabajo en **IT Support & Systems** y exploro cómo la inteligencia artificial puede mejorar el puesto de trabajo digital sin perder criterio humano, privacidad ni control.
+
+<div align="center">
+
+| 🛡️ Sistemas | 🧠 Inteligencia artificial | 📚 Aprendizaje en público |
+|---|---|---|
+| Microsoft 365 · Entra ID · Intune · Windows | Investigador de IA en formación | Documentar, probar, verificar y compartir |
+| Identidad, dispositivos y colaboración | Modelos, agentes y automatización | Sin humo: lo que aprendo, lo explico |
+
+</div>
+
+```mermaid
+flowchart LR
+    A["👤 Persona"] --> B["💻 Puesto de trabajo"]
+    B --> C["☁️ Microsoft 365"]
+    C --> D["🛡️ Entra ID + Intune"]
+    D --> E["🧠 IA asistida"]
+    E --> F["✅ Verificación humana"]
+    F --> A
+```
+
+**Mi brújula:** 🧭 seguridad primero · 🔎 verificar antes de creer · 🔐 privacidad por defecto · 🤝 la tecnología al servicio de las personas.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a78bfa,50:22d3ee,100:312e81&height=6" width="100%" alt="" />
+
+## 🧠 Academia visual de IA
+
+Una miniacademia abierta dentro de mi perfil: conceptos claros, diagramas y preguntas para pensar. Sin vender humo y sin atribuirme méritos que no tengo: **esto es aprendizaje en público**.
+
+### 1️⃣ ¿Cómo responde un modelo de lenguaje (LLM)?
+
+Un LLM no «sabe» como una persona: predice texto probable a partir de patrones aprendidos. Por eso puede sonar convincente… y aun así equivocarse.
+
+```mermaid
+flowchart LR
+    A["✍️ Tu pregunta<br/>(prompt)"] --> B["🧩 Tokens<br/>trozos de texto"]
+    B --> C["🧠 Modelo<br/>patrones + contexto"]
+    C --> D["🔮 Predicción<br/>siguiente token"]
+    D --> E["💬 Respuesta"]
+    E --> F{"🔎 ¿Verificada?"}
+    F -->|"Sí"| G["✅ Usar"]
+    F -->|"No"| H["⚠️ Contrastar fuentes"]
+```
+
+### 2️⃣ El mapa de conceptos
+
+| Concepto | En una frase | Ejemplo mental |
+|---|---|---|
+| 🤖 **IA** | Sistemas que realizan tareas que asociamos a la inteligencia | Reconocer, predecir, generar |
+| 📈 **Machine learning** | Aprender patrones desde datos | «Con estos ejemplos, ¿qué es probable?» |
+| 🕸️ **Deep learning** | Redes neuronales con muchas capas | Visión, voz y lenguaje |
+| 💬 **LLM** | Modelo entrenado con grandes cantidades de texto | Un asistente que redacta y resume |
+| 🧩 **Token** | Unidad mínima de texto que procesa el modelo | Como piezas de un puzle lingüístico |
+| 🎯 **Prompt** | Instrucción y contexto que damos al modelo | Objetivo + datos + formato + límites |
+| 📚 **RAG** | Buscar documentos y responder apoyándose en ellos | «Responde usando este manual» |
+| 🧭 **Embeddings** | Representar significados como vectores | Buscar por sentido, no solo por palabras |
+| 🕵️ **Agente** | Modelo que planifica y usa herramientas | Buscar, calcular, ejecutar pasos |
+| 🌫️ **Alucinación** | Respuesta fluida pero falsa o inventada | Por eso: verificar siempre |
+
+### 3️⃣ Anatomía de un buen prompt
+
+```text
+🎯 OBJETIVO   →  Qué quiero conseguir
+🧭 CONTEXTO   →  Para quién, con qué datos y qué restricciones
+🧱 FORMATO    →  Tabla, lista, resumen, código…
+🛑 LÍMITES    →  Qué no debe inventar ni compartir
+🔎 CONTROL    →  Fuentes, pasos y cómo verificar el resultado
+```
+
+> 💡 **Regla de oro:** un prompt claro no garantiza una respuesta verdadera. La verificación sigue siendo humana.
+
+### 4️⃣ RAG: responder con documentos, no de memoria
+
+```mermaid
+flowchart LR
+    A["📄 Documentos"] --> B["✂️ Fragmentos"]
+    B --> C["🧭 Embeddings"]
+    C --> D["🗄️ Índice vectorial"]
+    E["❓ Pregunta"] --> F["🔍 Búsqueda por significado"]
+    D --> F
+    F --> G["🧠 LLM + contexto"]
+    G --> H["💬 Respuesta con base documental"]
+```
+
+### 5️⃣ Agentes: del texto a la acción, con frenos
+
+```mermaid
+flowchart TD
+    A["🎯 Objetivo"] --> B["🧭 Plan"]
+    B --> C["🛠️ Herramienta"]
+    C --> D["👀 Observar resultado"]
+    D --> E{"✅ ¿Correcto y seguro?"}
+    E -->|"No"| B
+    E -->|"Sí"| F["🏁 Entregar"]
+    G["🧑‍✈️ Supervisión humana"] -.-> B
+    G -.-> E
+```
+
+### 🎓 Pon a prueba lo aprendido
+
+<details>
+<summary><b>❓ ¿Por qué un LLM puede inventar datos con total seguridad?</b></summary>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alvaro--navarro)
-[![Email](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alvaronavarro.it@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-alvaronavarroIT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alvaronavarroIT)
-[![Switzerland](https://img.shields.io/badge/BASE-SWITZERLAND-DA291C?style=for-the-badge&logo=switzerland&logoColor=white)](#)
+Porque genera texto probable, no verdades comprobadas. La fluidez no es evidencia: contrasta cifras, fechas, citas y enlaces con fuentes fiables.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0891b2,100:a78bfa&height=6&section=header" width="100%" />
+</details>
 
-</div>
+<details>
+<summary><b>❓ ¿Qué aporta RAG frente a preguntar sin contexto?</b></summary>
 
-## ◈◈◈ IDENTITY CORE // ONLINE
+<br/>
 
-```yaml
-operator: Alvaro Navarro Martinez
-base: Opfikon, Zurich area, Switzerland
-primary_system: IT Support & Systems Administration
-speciality: Artificial Intelligence / Research / Future Technology
-mission: Make technology reliable, human and intelligent
-parallel_protocol: AI researcher and builder
-languages:
-  Spanish: native
-  English: C1/C2
-  German: B2, improving
-  Italian: B2
-status: Open to long-term international opportunities
-```
+Aporta documentos concretos en el momento de responder. Así la respuesta puede apoyarse en tu manual, tu normativa o tus datos, en lugar de depender solo de la memoria del modelo.
 
-I am building my career at the speed technology is changing.
+</details>
 
-I am an AI researcher in formation, fascinated by technology, intelligence and the speed at which the future is arriving.
+<details>
+<summary><b>❓ ¿Qué hace diferente a un agente de un chatbot?</b></summary>
 
-I live to discover, investigate and develop: to understand how intelligent systems work, how they change people, and how they will reshape work, learning and society.
+<br/>
 
-My focus now is growth: developing personally and professionally, understanding where technology is going, and preparing for a future where IT, automation and AI work together.
+Un agente no solo conversa: planifica pasos, usa herramientas, observa resultados y corrige el rumbo. Precisamente por eso necesita permisos claros, límites y supervisión humana.
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/alvaronavarroIT/alvaronavarroIT/main/ai-evolution.png?v=3" width="100%" alt="AI Evolution Timeline" />
-</div>
+</details>
 
+<details>
+<summary><b>📖 Glosario rápido</b></summary>
 
-<div align="center">
+<br/>
 
-### ⚡ Reliable systems · Clear support · Intelligent future ⚡
+- **Contexto:** información que el modelo puede tener en cuenta al responder.
+- **Inferencia:** el momento en que el modelo ya entrenado genera una respuesta.
+- **Temperatura:** ajuste que influye en cuánto varía la respuesta; más no significa mejor.
+- **Fine-tuning:** ajuste adicional de un modelo con datos específicos.
+- **Multimodal:** capaz de trabajar con texto, imagen, audio u otros formatos.
+- **Human-in-the-loop:** una persona revisa y decide en los puntos importantes.
 
-</div>
+</details>
 
----
+### 🕰️ Línea temporal exprés
 
-## ◈◈◈ AI RESEARCH PROTOCOL // ACTIVE
+`2016 AlphaGo` → `2017 Transformers` → `2020 GPT-3` → `2022 ChatGPT` → `2024 Multimodalidad` → `Hoy: agentes con herramientas`
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312e81,50:22d3ee,100:a78bfa&height=6" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:312e81,50:7c3aed,100:06b6d4&height=120&section=header&text=AI%20RESEARCH%20PROTOCOL&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" />
+## 🔭 Radar de aprendizaje
 
-</div>
-
-Alongside my IT career, I am developing a parallel path as an **AI researcher and builder**.
-
-### How can AI agents take real work off people's plates without taking away human judgement?
-
-```text
-        HUMAN JUDGEMENT
-              │
-              ▼
-┌──────────────────────────────┐
-│        AI AGENT LAYER        │
-│  Research · Organise · Draft │
-│  Follow up · Prepare · Learn │
-└──────────────────────────────┘
-              │
-              ▼
-        REAL WORK, DONE BETTER
-```
-
-<div align="center">
-
-![AI Agents](https://img.shields.io/badge/AI%20AGENTS-RESEARCH%20%26%20BUILDING-7C3AED?style=for-the-badge&logo=openai&logoColor=white)
-![Automation](https://img.shields.io/badge/AUTOMATION-WORKFLOWS-06B6D4?style=for-the-badge&logo=zapier&logoColor=white)
-![Human AI](https://img.shields.io/badge/HUMAN--AI-COLLABORATION-2563EB?style=for-the-badge&logo=googlebard&logoColor=white)
-![Future](https://img.shields.io/badge/FUTURE-WORKPLACE-020617?style=for-the-badge&logo=rocket&logoColor=white)
-
-</div>
-
-**Current research vectors**
-
-- 🤖 AI agents for productivity and professional workflows
-- 🧠 Human-AI collaboration
-- ✍️ Prompt design and evaluation
-- ⚙️ Automation of repetitive knowledge work
-- 🔮 The future of IT support and systems administration
-
-I am **building in public**: learning by creating, testing ideas in the real world and documenting what works, what fails and what comes next.
-
----
-
-## ◈◈◈ LANGUAGE INTERFACE // SYNCED
-
-<div align="center">
-
-![Spanish](https://img.shields.io/badge/ESPAÑOL-NATIVE-AA151B?style=for-the-badge)
-![English](https://img.shields.io/badge/ENGLISH-C1%2FC2-012169?style=for-the-badge)
-![German](https://img.shields.io/badge/DEUTSCH-B2-000000?style=for-the-badge)
-![Italian](https://img.shields.io/badge/ITALIANO-B2-009246?style=for-the-badge)
-
-</div>
-
----
-
-## ◈◈◈ SIGNAL // TRANSMITTING
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=820&lines=BASED+IN+SWITZERLAND.;WORKING+IN+ENGLISH.;THINKING+IN+SYSTEMS.;BUILDING+WHAT%27S+NEXT.)](https://git.io/typing-svg)
-
-</div>
-
-Open to long-term IT opportunities with professional development, especially in international environments where **technology, people and AI** meet.
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a78bfa,30:22d3ee,60:0891b2,100:020617&height=180&section=footer&text=LET%27S%20BUILD%20WHAT%27S%20NEXT&fontSize=34&fontColor=ffffff&animation=twinkling&fontAlignY=65" width="100%" />
-
-[LinkedIn](https://www.linkedin.com/in/alvaro--navarro) · [alvaronavarro.it@gmail.com](mailto:alvaronavarro.it@gmail.com) · [github.com/alvaronavarroIT](https://github.com/alvaronavarroIT)
-
-</div>
-
----
-
-
-
-## ◈◈◈ AI EVOLUTION // MY INVOLVEMENT
-
-Technology did not change slowly. It accelerated.
-
-```text
-2017  Transformers changed how machines understand language
-2020  Large models learned from the world at scale
-2022  AI became conversational for everyone
-2023  Copilots entered everyday work
-2024  Agents started researching, planning and acting
-2025  Human-AI collaboration became a professional skill
-2026  The question is no longer if AI changes work, but who adapts first
-```
-
-I became involved because I refused to watch that change from the outside.
-
-While working in IT support and systems administration, I started asking a different question: **what happens when the workplace itself becomes intelligent?**
-
-That question turned into a parallel path: studying AI agents, testing workflows, designing prompts, evaluating outputs and building systems where human judgement stays in control while machines handle speed, research and repetition.
-
-I am not interested in AI as a buzzword. I am interested in AI as leverage: fewer repetitive tasks, faster decisions, better support, clearer information and more time for work that actually needs a human.
-
-> The future will not belong to people who fear AI, or to people who blindly trust it. It will belong to people who learn how to work with it.
-
----
-
-## ◈◈◈ AI TIMELINE // EDUCATIONAL PROJECT
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:020617,40:7c3aed,70:0891b2,100:22d3ee&height=130&section=header&text=THE%20EVOLUTION%20OF%20ARTIFICIAL%20INTELLIGENCE&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=55" width="100%" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=900&lines=FROM+IDEA+TO+INTELLIGENCE.;FROM+RULES+TO+LEARNING.;FROM+CHATBOTS+TO+AGENTS.;THE+FUTURE+IS+BEING+BUILT+NOW.)](https://git.io/typing-svg)
-
-</div>
-
-| Year | Milestone | Why it matters |
+| 🌐 Área | Qué estoy explorando | Para qué |
 |---|---|---|
-| **1950** | Turing Test | Asked whether machines could imitate human intelligence |
-| **1956** | Dartmouth Workshop | Artificial Intelligence got its name |
-| **1997** | Deep Blue beats Kasparov | Machines surpassed humans in chess |
-| **2011** | Watson wins Jeopardy! | AI handled language, clues and uncertainty |
-| **2012** | Deep Learning breakthrough | Neural networks transformed computer vision |
-| **2016** | AlphaGo beats Lee Sedol | AI mastered intuition-like strategy in Go |
-| **2017** | Transformers | The architecture behind modern language models |
-| **2020** | GPT-3 | Large models showed general language ability |
-| **2022** | ChatGPT | Conversational AI reached the public |
-| **2023** | Copilots everywhere | AI entered documents, code, search and work |
-| **2024** | Multimodal AI | Text, image, audio and video in one system |
-| **2025** | AI Agents | Systems began researching, planning and acting |
-| **2026** | Human-AI Teams | The skill is collaboration, judgement and adaptation |
+| ☁️ **Microsoft 365** | Identidad, dispositivos y colaboración | Puestos de trabajo seguros y productivos |
+| 🧠 **IA aplicada** | LLM, RAG, agentes y evaluación | Automatizar con criterio y verificar resultados |
+| ⚙️ **Automatización** | PowerShell y Python | Reducir tareas repetitivas y errores |
+| 🐙 **Git y GitHub** | Control de versiones y documentación | Trabajar y aprender en abierto |
+| 🔐 **Seguridad y privacidad** | Mínimo privilegio y protección de datos | Innovar sin exponer a las personas |
 
-```text
-1950 ── idea
-1956 ── name
-1997 ── chess
-2012 ── deep learning
-2016 ── Go
-2017 ── transformers
-2022 ── conversation
-2024 ── multimodal
-2025 ── agents
-2026 ── human-AI teams ──► future
+```mermaid
+mindmap
+  root(("🚀 Futuro del trabajo"))
+    "🛡️ Seguridad"
+      "Identidad"
+      "Dispositivos"
+      "Privacidad"
+    "🧠 IA"
+      "LLM"
+      "RAG"
+      "Agentes"
+    "👥 Personas"
+      "Formación"
+      "Accesibilidad"
+      "Confianza"
 ```
 
-### What AI changed
+## 🧰 Caja de herramientas
 
-- **Work:** repetitive tasks became automatable, judgement became more valuable
-- **Education:** learning became personal, instant and interactive
-- **Creativity:** images, music, video and code became co-created
-- **Medicine:** diagnosis, research and discovery accelerated
-- **Business:** decisions became faster, data became usable
-- **IT:** support, administration and security began transforming
+<div align="center">
 
-### The lesson
+![Herramientas](https://skillicons.dev/icons?i=windows,powershell,python,git,github,vscode,azure,docker,linux,md&perline=10)
 
-AI is not magic. It is mathematics, data, compute and human imagination moving at exponential speed.
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Entra ID](https://img.shields.io/badge/Entra%20ID-312e81?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Intune](https://img.shields.io/badge/Intune-0891b2?style=for-the-badge&logo=microsoft&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 
-The people who understand it early will not just use the future. They will help design it.
+</div>
+
+## 🌍 Idiomas
+
+<div align="center">
+
+![Español nativo](https://img.shields.io/badge/Espa%C3%B1ol-Nativo-AA151B?style=for-the-badge)
+![English C1](https://img.shields.io/badge/English-C1-012169?style=for-the-badge)
+![Deutsch B2](https://img.shields.io/badge/Deutsch-B2-000000?style=for-the-badge)
+![Italiano B2](https://img.shields.io/badge/Italiano-B2-009246?style=for-the-badge)
+
+</div>
+
+> 🇨🇭 Con base en **Suiza**, trabajo en **inglés** y estoy abierto a oportunidades de IT a largo plazo.
+
+## 📡 Contacto
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alvaro--navarro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alvaro-navarro)
+[![Correo](https://img.shields.io/badge/alvaronavarro.it%40gmail.com-Escr%C3%ADbeme-22d3ee?style=for-the-badge&logo=gmail&logoColor=black)](mailto:alvaronavarro.it@gmail.com)
+
+![Visitas al perfil](https://komarev.com/ghpvc/?username=alvaronavarroIT&label=Visitas%20al%20perfil&color=0891b2&style=for-the-badge)
+
+### *«La mejor forma de predecir el futuro es construirlo, verificarlo y compartir lo aprendido.»*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a78bfa,25:22d3ee,50:0891b2,75:312e81,100:020617&height=180&section=footer&animation=twinkling" width="100%" alt="" />
+
+</div>
