@@ -31,7 +31,7 @@
 </div>
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["👤 Persona"] --> B["💻 Puesto de trabajo"]
     B --> C["☁️ Microsoft 365"]
     C --> D["🛡️ Entra ID + Intune"]
@@ -53,7 +53,7 @@ Una miniacademia abierta dentro de mi perfil: conceptos claros, diagramas y preg
 Un LLM no «sabe» como una persona: predice texto probable a partir de patrones aprendidos. Por eso puede sonar convincente… y aun así equivocarse.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["✍️ Tu pregunta<br/>(prompt)"] --> B["🧩 Tokens<br/>trozos de texto"]
     B --> C["🧠 Modelo<br/>patrones + contexto"]
     C --> D["🔮 Predicción<br/>siguiente token"]
@@ -93,9 +93,9 @@ flowchart LR
 ### 4️⃣ RAG: responder con documentos, no de memoria
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["📄 Documentos"] --> B["✂️ Fragmentos"]
-    B --> C["🧭 Embeddings"]
+    B --> C["🧭 Vectores de significado"]
     C --> D["🗄️ Índice vectorial"]
     E["❓ Pregunta"] --> F["🔍 Búsqueda por significado"]
     D --> F
@@ -178,19 +178,19 @@ Un agente no solo conversa: planifica pasos, usa herramientas, observa resultado
 
 ```mermaid
 mindmap
-  root(("🚀 Futuro del trabajo"))
-    "🛡️ Seguridad"
-      "Identidad"
-      "Dispositivos"
-      "Privacidad"
-    "🧠 IA"
-      "LLM"
-      "RAG"
-      "Agentes"
-    "👥 Personas"
-      "Formación"
-      "Accesibilidad"
-      "Confianza"
+  root((🚀 Futuro del trabajo))
+    🛡️ Seguridad
+      Identidad
+      Dispositivos
+      Privacidad
+    🧠 IA
+      LLM
+      RAG
+      Agentes
+    👥 Personas
+      Formación
+      Accesibilidad
+      Confianza
 ```
 
 ## 🧰 Caja de herramientas
